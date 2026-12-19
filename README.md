@@ -56,11 +56,11 @@
 ## 검증
 - `build.py --check` OK (미치환 토큰 0 · 외부 리소스 0 · 네트워크 호출 코드 0 · 금지어 0 · pro 체험 요소/외부 URL 0 · demo 계산서 4건·잠금 5종·워터마크·대기자 폼·형제 52 · 엘루 WebP 파비콘+배지 2곳 · 정적 2D SVG 0)
 - `tests/qa.py` — **134/134 통과**. 정적 검사 + 정식판(Python 독립 모델 대조: XML ElementTree·HTMLParser·csv·base64로 예시 5파일 파싱 → 8건×20필드 전수 일치 · vatSummary·clientStats·monthlyStats·tagStats·allIssues 일치 · CSV 3종 전문 일치·수식 주입·음수 · JSON 백업/복원/거부/정규화 · 파일 업로드·드래그&드롭·붙여넣기 · 기간(월) 필터 · 상세 편집·태깅 규칙 추가/삭제·삭제/초기화 2회 · A4 2종 PDF · 1440/390) + 체험판(배너·잠금 5종·대기자 폼·형제 52·예시 4건==Python·5번째 차단·워터마크 PDF·로드/JSON 절단·390). 결과는 `tests/qa_report.json`.
-- `tests/live_check.py` — 실서버 HTTP 200 · SHA-256 == dist/demo/index.html · 라이브 체험판 동작(예시 4건·vatSummary·필터·워터마크 PDF·잠금·차단·390). 결과 `tests/live_check.log`.
+- `tests/live_check.py` — **28/28 통과**. 실서버 HTTP 200 · SHA-256 == dist/demo/index.html · 라이브 체험판 동작(예시 4건·vatSummary·필터·워터마크 PDF·잠금·차단·390). 결과 `tests/live_check.log`.
 - 산출물 크기·해시: `dist/pro/index.html` 181,077B (SHA-256 `eac84ecb562463f7f81b6621c2d025118b3089a27e3fca2efdfd666b8373d141`) · `dist/demo/index.html` 198,863B (SHA-256 `1191ec6eb4f2b798156e474003c4142771e065df981fe568138c7d66bf87953c`) · `dist/판매용/MailTaxFlowKit_v1.0.zip` 180,765B (SHA-256 `9690c5ff0ed20354169773a3c470d8a682662caac3f8083578457855b88540db`) · 사용안내.txt 17,824B (`bf8aba81…`) · 사용안내.pdf 133,348B (`94822b2a…`) · 예시 파일 5개(`s1` XML · `s2` HTML · `s3` base64 HTML · `s4` CSV · `s5` 수정 XML).
 
 ## 공개 (GitHub Pages)
-- **https://lightpia74.github.io/mailtaxflow/** — 저장소 `lightpia74/mailtaxflow` (공개 · main /(root) Pages) · HTTP 200 · 데모 SHA-256 == `dist/demo/index.html` (`1191ec6e…7953c`) · 업로드 사본 `../publish_20261219aa/mailtaxflow/`
+- **https://lightpia74.github.io/mailtaxflow/** — 저장소 `lightpia74/mailtaxflow` (공개 · main /(root) Pages · 커밋 `4dcce17` Upload MailTaxFlowKit demo (52nd kit)) · HTTP 200 · 198,863B · 데모 SHA-256 == `dist/demo/index.html` (`1191ec6e…7953c`) · 업로드 사본 `../publish_20261219aa/mailtaxflow/`
 - `gh` 토큰 무효(403) → 브라우저 GitHub 세션 `/new`(Public + Add README, lightpia74/mailtaxflow) → `/upload/main`에 index.html·README.md 2개 연달아 첨부 → Commit → Settings > Pages main /(root) → 약 40초 뒤 200. (`browser_close` 호출 안 함)
 
 ## 증빙 (`../evidence_20261219/`)
